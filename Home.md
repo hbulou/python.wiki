@@ -2,3 +2,5 @@ Welcome to the python wiki!
 <img width="1079" height="1341" alt="image" src="https://github.com/user-attachments/assets/f19493ab-53ee-45ad-a92e-5e1b4937f397" />
 
 <img width="511" height="590" alt="image" src="https://github.com/user-attachments/assets/c77c64f2-3972-4b76-9a95-fd3747c627a7" />
+
+<img width="522" height="720" alt="image" src="https://github.com/user-attachments/assets/85faf9d3-742a-4ca6-b098-7d2c7da4b12a" />
