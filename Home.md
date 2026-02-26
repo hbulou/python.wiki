@@ -3,6 +3,7 @@
 [Principales biliothèques Python](https://github.com/hbulou/python/wiki/Principales-bilioth%C3%A8ques-Python)
 
 [Fabriquer un fichier requirements pour le venv python](https://github.com/hbulou/python/wiki/Fabriquer-un-fichier-requirements-pour-le-venv-python)
+
 --------------
 
 <img width="512" height="640" alt="image" src="https://github.com/user-attachments/assets/149fbd02-7373-48d7-8474-482aafb3e49f" />
