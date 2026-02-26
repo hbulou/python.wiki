@@ -1,6 +1,6 @@
 [Gem.](https://gemini.google.com/app/177ba4bf3a1473cf)
 
-](https://github.com/hbulou/python/wiki/Fabriquer-un-fichier-requirements-pour-le-venv-python)
+[Fabriquer un fichier requirements pour le venv python](https://github.com/hbulou/python/wiki/Fabriquer-un-fichier-requirements-pour-le-venv-python)
 --------------
 
 <img width="512" height="640" alt="image" src="https://github.com/user-attachments/assets/149fbd02-7373-48d7-8474-482aafb3e49f" />
