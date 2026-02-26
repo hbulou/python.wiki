@@ -1,6 +1,6 @@
 [Gem.](https://gemini.google.com/app/177ba4bf3a1473cf)
 
-[Principales biliothèques Python]()
+[Principales biliothèques Python](https://github.com/hbulou/python/wiki/Principales-bilioth%C3%A8ques-Python)
 
 [Fabriquer un fichier requirements pour le venv python](https://github.com/hbulou/python/wiki/Fabriquer-un-fichier-requirements-pour-le-venv-python)
 --------------
