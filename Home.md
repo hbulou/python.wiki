@@ -3,6 +3,7 @@
 [Principales biliothèques Python](https://github.com/hbulou/python/wiki/Principales-bilioth%C3%A8ques-Python)
 
 [Fabriquer un fichier requirements pour le venv python](https://github.com/hbulou/python/wiki/Fabriquer-un-fichier-requirements-pour-le-venv-python)
+[Lancer un script python en arrière plan sur un serveur](https://github.com/hbulou/python/wiki/Lancer-un-script-python-en-arri%C3%A8re-plan)
 
 --------------
 
