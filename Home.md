@@ -6,6 +6,8 @@
 
 [Lancer un script python en arrière plan sur un serveur](https://github.com/hbulou/python/wiki/Lancer-un-script-python-en-arri%C3%A8re-plan)
 
+Python & Blender
+* 3D Scientific Visualization With Blender, Brian R. Kent in Calibre
 --------------
 
 <img width="512" height="640" alt="image" src="https://github.com/user-attachments/assets/149fbd02-7373-48d7-8474-482aafb3e49f" />
